@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  }
+  
+  h1, h2, h3, .font-display {
+    font-family: 'Syne', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .font-brand {
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  .font-signature {
+    font-family: 'Dancing Script', cursive;
+  }
+}
+
+/* Custom Gold & Glass Utilities */
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #F5D372 0%, #D4AF37 40%, #B8860B 80%, #8B6508 100%);
+}
+
+.bg-gold-metallic {
+  background: linear-gradient(180deg, #E6B84F 0%, #C49326 50%, #9B6F13 100%);
+}
+
+.bg-gold-gradient-subtle {
+  background: linear-gradient(135deg, rgba(243, 199, 102, 0.15) 0%, rgba(212, 175, 55, 0.05) 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #FFE89E 0%, #E8B949 45%, #D4AF37 75%, #B8860B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gold-metallic {
+  background: linear-gradient(180deg, #FFF0B8 0%, #E2B342 50%, #B8860B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.border-gold-subtle {
+  border-color: rgba(212, 175, 55, 0.25);
+}
+
+.border-gold-glow {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.2);
+}
+
+.nm-card-glow {
+  position: relative;
+  border: 1px solid rgba(220, 180, 65, 0.35);
+  background: linear-gradient(145deg, rgba(30, 30, 40, 0.65) 0%, rgba(14, 14, 20, 0.82) 100%);
+  backdrop-filter: blur(22px) saturate(190%);
+  -webkit-backdrop-filter: blur(22px) saturate(190%);
+  box-shadow: 
+    0 10px 28px -4px rgba(0, 0, 0, 0.75),
+    0 2px 8px rgba(0, 0, 0, 0.4),
+    inset 0 1px 1px 0 rgba(255, 240, 190, 0.22),
+    inset 0 -1px 1px 0 rgba(0, 0, 0, 0.4);
+}
+
+.nm-card-glow:hover {
+  border-color: rgba(245, 195, 75, 0.65);
+  background: linear-gradient(145deg, rgba(36, 36, 48, 0.72) 0%, rgba(18, 18, 26, 0.88) 100%);
+  box-shadow: 
+    0 14px 34px -4px rgba(0, 0, 0, 0.85),
+    0 0 20px 0 rgba(220, 180, 65, 0.22),
+    inset 0 1px 2px 0 rgba(255, 245, 205, 0.32);
+}
+
+.nm-card-glow-interactive:active {
+  transform: scale(0.97);
+}
+
+.nm-glass-frame {
+  background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.08) 0%, transparent 60%), rgba(11, 11, 15, 0.88);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  border: 1px solid rgba(212, 175, 55, 0.32);
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.85), 0 0 25px rgba(212, 175, 55, 0.12);
+}
+
+.glass-card {
+  background: rgba(18, 18, 22, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(243, 199, 102, 0.14);
+}
+
+.glass-card-hover {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-hover:hover {
+  background: rgba(26, 26, 32, 0.9);
+  border-color: rgba(243, 199, 102, 0.35);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.5), 0 0 12px rgba(212, 175, 55, 0.12);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D0D10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272730;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* Print Optimization for Evaluations and Workouts */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #111827 !important;
+    font-size: 11pt;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-only {
+    display: block !important;
+  }
+  
+  .print-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+  
+  .print-card {
+    background: #FFFFFF !important;
+    border: 1px solid #E5E7EB !important;
+    color: #111827 !important;
+    page-break-inside: avoid;
+    box-shadow: none !important;
+  }
+
+  .print-heading {
+    color: #92400E !important;
+  }
+  
+  .page-break {
+    page-break-before: always;
+  }
+}
+

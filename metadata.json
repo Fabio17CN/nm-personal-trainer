@@ -1,0 +1,6 @@
+{
+  "name": "NM Personal Trainer",
+  "description": "Painel NM v4 - Sistema completo para Personal Trainer com tema preto e dourado, 16 módulos integrados, avaliação física e postural 4 vistas, treinos, financeiro e controle de alunos.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
